@@ -1,0 +1,63 @@
+[2026-05-02T05:05:43.193Z] [INFO] Testing Vehicle Scheduling with sample data 
+[2026-05-02T05:05:43.200Z] [INFO] Processing depot {"depotId":1,"hours":60}
+[2026-05-02T05:05:43.202Z] [INFO] Processing depot {"depotId":2,"hours":135}
+[2026-05-02T05:05:43.203Z] [INFO] Processing depot {"depotId":3,"hours":188}
+[2026-05-02T05:05:43.203Z] [INFO] Processing depot {"depotId":4,"hours":97}
+[2026-05-02T05:05:43.205Z] [INFO] Processing depot {"depotId":5,"hours":164}
+[2026-05-02T05:05:43.209Z] [INFO] Vehicle scheduler test completed {"depots":5,"vehicles":20,"totalImpact":453,"allTestsPassed":true}
+[2026-05-02T05:05:47.591Z] [INFO] Testing Priority Inbox with sample data 
+[2026-05-02T05:05:47.593Z] [DEBUG] Notification added to priority inbox {"notificationId":"1","type":"Placement","heapSize":1,"priorityScore":12999}
+[2026-05-02T05:05:47.593Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Placement","heapSize":2,"priorityScore":12995}
+[2026-05-02T05:05:47.593Z] [DEBUG] Notification added to priority inbox {"notificationId":"3","type":"Result","heapSize":3,"priorityScore":11999.5}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"4","type":"Result","heapSize":4,"priorityScore":11969.999}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"5","type":"Event","heapSize":5,"priorityScore":10989.999}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"6","type":"Placement","heapSize":6,"priorityScore":12997.999}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"7","type":"Event","heapSize":7,"priorityScore":10939.999}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"8","type":"Result","heapSize":8,"priorityScore":11996.999}
+[2026-05-02T05:05:47.594Z] [DEBUG] Notification added to priority inbox {"notificationId":"9","type":"Placement","heapSize":9,"priorityScore":12999.899}
+[2026-05-02T05:05:47.595Z] [DEBUG] Notification added to priority inbox {"notificationId":"10","type":"Event","heapSize":10,"priorityScore":10954.998}
+[2026-05-02T05:05:47.595Z] [DEBUG] Notification added to priority inbox {"notificationId":"11","type":"Result","heapSize":10,"priorityScore":11979.998}
+[2026-05-02T05:05:47.595Z] [DEBUG] Notification added to priority inbox {"notificationId":"12","type":"Placement","heapSize":10,"priorityScore":12991.998}
+[2026-05-02T05:05:47.600Z] [INFO] Priority Inbox test completed {"totalNotifications":12,"topNotifications":10,"allTestsPassed":true}
+[2026-05-02T06:15:40.070Z] [DEBUG] Notification added to priority inbox {"notificationId":"1","type":"Event","heapSize":1,"priorityScore":10999}
+[2026-05-02T06:15:40.071Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Result","heapSize":2,"priorityScore":11999.498}
+[2026-05-02T06:15:40.072Z] [DEBUG] Notification added to priority inbox {"notificationId":"3","type":"Placement","heapSize":3,"priorityScore":12999.997}
+[2026-05-02T06:15:40.072Z] [DEBUG] Notification added to priority inbox {"notificationId":"4","type":"Placement","heapSize":3,"priorityScore":12999.897}
+[2026-05-02T06:15:40.075Z] [DEBUG] Notification added to priority inbox {"notificationId":"1","type":"Event","heapSize":1,"priorityScore":10999.999}
+[2026-05-02T06:15:40.075Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Result","heapSize":2,"priorityScore":11999.999}
+[2026-05-02T06:15:40.075Z] [DEBUG] Notification added to priority inbox {"notificationId":"3","type":"Placement","heapSize":3,"priorityScore":12999.999}
+[2026-05-02T06:15:40.078Z] [DEBUG] Notification added to priority inbox {"notificationId":"1","type":"Placement","heapSize":1,"priorityScore":13000}
+[2026-05-02T06:15:40.079Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Result","heapSize":2,"priorityScore":11997.999}
+[2026-05-02T06:15:40.081Z] [DEBUG] Notification added to priority inbox {"notificationId":"1","type":"Result","heapSize":1,"priorityScore":11999}
+[2026-05-02T06:15:40.082Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Event","heapSize":2,"priorityScore":10998}
+[2026-05-02T06:15:40.082Z] [DEBUG] Notification added to priority inbox {"notificationId":"3","type":"Placement","heapSize":3,"priorityScore":12997}
+[2026-05-02T06:15:40.083Z] [DEBUG] Notification added to priority inbox {"notificationId":"4","type":"Result","heapSize":4,"priorityScore":11996}
+[2026-05-02T06:15:40.083Z] [DEBUG] Notification added to priority inbox {"notificationId":"5","type":"Event","heapSize":5,"priorityScore":10995}
+[2026-05-02T06:15:40.083Z] [DEBUG] Notification added to priority inbox {"notificationId":"6","type":"Placement","heapSize":6,"priorityScore":12994}
+[2026-05-02T06:15:40.084Z] [DEBUG] Notification added to priority inbox {"notificationId":"7","type":"Result","heapSize":7,"priorityScore":11993}
+[2026-05-02T06:15:40.084Z] [DEBUG] Notification added to priority inbox {"notificationId":"8","type":"Event","heapSize":8,"priorityScore":10992}
+[2026-05-02T06:15:40.084Z] [DEBUG] Notification added to priority inbox {"notificationId":"9","type":"Placement","heapSize":9,"priorityScore":12991}
+[2026-05-02T06:15:40.085Z] [DEBUG] Notification added to priority inbox {"notificationId":"10","type":"Result","heapSize":10,"priorityScore":11990}
+[2026-05-02T06:15:40.086Z] [DEBUG] Notification added to priority inbox {"notificationId":"11","type":"Event","heapSize":10,"priorityScore":10989}
+[2026-05-02T06:15:40.086Z] [DEBUG] Notification added to priority inbox {"notificationId":"12","type":"Placement","heapSize":10,"priorityScore":12988}
+[2026-05-02T06:15:40.086Z] [DEBUG] Notification added to priority inbox {"notificationId":"13","type":"Result","heapSize":10,"priorityScore":11987}
+[2026-05-02T06:15:40.087Z] [DEBUG] Notification added to priority inbox {"notificationId":"14","type":"Event","heapSize":10,"priorityScore":10986}
+[2026-05-02T06:15:40.087Z] [DEBUG] Notification added to priority inbox {"notificationId":"15","type":"Placement","heapSize":10,"priorityScore":12985}
+[2026-05-02T06:15:40.088Z] [DEBUG] Notification added to priority inbox {"notificationId":"16","type":"Result","heapSize":10,"priorityScore":11984}
+[2026-05-02T06:15:40.088Z] [DEBUG] Notification added to priority inbox {"notificationId":"17","type":"Event","heapSize":10,"priorityScore":10983}
+[2026-05-02T06:15:40.089Z] [DEBUG] Notification added to priority inbox {"notificationId":"18","type":"Placement","heapSize":10,"priorityScore":12982}
+[2026-05-02T06:15:40.089Z] [DEBUG] Notification added to priority inbox {"notificationId":"19","type":"Result","heapSize":10,"priorityScore":11981}
+[2026-05-02T06:15:40.089Z] [DEBUG] Notification added to priority inbox {"notificationId":"20","type":"Event","heapSize":10,"priorityScore":10980}
+[2026-05-02T06:15:40.090Z] [DEBUG] Notification added to priority inbox {"notificationId":"2","type":"Event","heapSize":1,"priorityScore":10990}
+[2026-05-02T06:15:40.094Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_0","type":"Placement","heapSize":1,"priorityScore":13000}
+[2026-05-02T06:15:40.094Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_1","type":"Placement","heapSize":2,"priorityScore":12880}
+[2026-05-02T06:15:40.095Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_2","type":"Result","heapSize":3,"priorityScore":11970}
+[2026-05-02T06:15:40.095Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_3","type":"Result","heapSize":4,"priorityScore":10200}
+[2026-05-02T06:15:40.095Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_4","type":"Event","heapSize":5,"priorityScore":10700}
+[2026-05-02T06:15:40.096Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_5","type":"Event","heapSize":6,"priorityScore":7400}
+[2026-05-02T06:15:40.096Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_6","type":"Placement","heapSize":7,"priorityScore":12100}
+[2026-05-02T06:15:40.096Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_7","type":"Result","heapSize":8,"priorityScore":11880}
+[2026-05-02T06:15:40.097Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_8","type":"Event","heapSize":9,"priorityScore":10994}
+[2026-05-02T06:15:40.097Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_9","type":"Placement","heapSize":10,"priorityScore":12940}
+[2026-05-02T06:15:40.097Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_10","type":"Result","heapSize":10,"priorityScore":11400}
+[2026-05-02T06:15:40.097Z] [DEBUG] Notification added to priority inbox {"notificationId":"complex_11","type":"Event","heapSize":10,"priorityScore":8300}
